@@ -8,6 +8,23 @@ You do not need to be an experienced architect to start. You do need to decide w
 
 Version: 0.4.0. License: [MIT](LICENSE).
 
+## Copy and paste into your coding agent
+
+Open your project's directory, then paste this prompt. It works for new and existing projects; the [setup guide](docs/project-setup.md) provides the full procedure.
+
+```text
+Read https://github.com/janky-h/vibe-coding-standards and apply its standards to
+this project. Follow docs/project-setup.md and its linked standards, choosing the
+new-project or existing-project procedure after inspecting this workspace.
+Complete the local setup: merge tailored AGENTS.md instructions, record the source
+commit and adoption decisions, and document real owners, paths, commands, and
+quality gates. Include stable-core architecture, feature modules, collaboration,
+and the DSphere test-and-repair profile for web applications. Preserve existing
+work and higher-priority rules; keep this setup to documentation. Ask only about
+material missing decisions and continue independent work. Validate the changes
+and report files changed, checks actually run, and remaining gaps. Use English.
+```
+
 ## Start here
 
 1. Open your project in a coding agent and copy the [new-project or existing-project setup prompt](docs/project-setup.md). It applies the standards locally and records the remaining decisions. Then read the [quick start](docs/quick-start.md) for your first development task.
