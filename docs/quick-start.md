@@ -2,6 +2,8 @@
 
 English | [简体中文](../zh-CN/docs/quick-start.md)
 
+First time adopting the standard? Use the [project setup guide and copyable prompts](project-setup.md) to prepare a new or existing repository. This page walks through the first development task after setup.
+
 Start with one small, useful behavior and one person accountable for the result. Ask the agent to explain unfamiliar terms as they appear. More agents help only after the work has clear boundaries.
 
 ## The first hour

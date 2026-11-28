@@ -6,22 +6,22 @@ A practical engineering standard for people building software with coding agents
 
 You do not need to be an experienced architect to start. You do need to decide what the product should do, understand which component owns each rule, and check that the delivered behavior matches your intent. An agent can prepare decisions and evidence; it cannot turn an assumption into an approved requirement or a passing result.
 
-Version: 0.3.0. License: [MIT](LICENSE).
+Version: 0.4.0. License: [MIT](LICENSE).
 
 ## Start here
 
-1. Read the [quick start](docs/quick-start.md). It includes a first-task prompt and a small project layout.
+1. Open your project in a coding agent and copy the [new-project or existing-project setup prompt](docs/project-setup.md). It applies the standards locally and records the remaining decisions. Then read the [quick start](docs/quick-start.md) for your first development task.
 2. Adopt the [core standard](docs/standard.md) and [stable-core architecture rules](docs/extensible-architecture.md), then use the [development workflow](docs/development-workflow.md) for each change.
-3. Copy [the agent instructions template](templates/AGENTS.template.md) into your project's `AGENTS.md`. Fill in real owners, paths, and commands before asking an agent to change code.
+3. Review the resulting `AGENTS.md`. For manual setup, adapt [the agent instructions template](templates/AGENTS.template.md) and merge it with existing instructions. Fill in real owners, paths, and commands before asking an agent to change code.
 4. Use the [quality gates](docs/quality-gates.md) to decide when work is ready for implementation, integration, and release.
 5. For parallel work, agree on the [collaboration protocol](docs/collaboration.md) and assign tasks with the [task template](templates/TASK.md).
-
 6. For web applications, install [dsphere-agent MCP](docs/dsphere-agent-installation.md) and adopt the [automatic browser test and repair loop](docs/web-testing.md).
 
 ## What is included
 
 | Material | Purpose |
 | --- | --- |
+| [Project setup and copyable prompts](docs/project-setup.md) | Apply the standards to a new or existing project, pin the source, and verify adoption |
 | [Core standard](docs/standard.md) | Architecture, contracts, state, security, and reliable agent behavior |
 | [Stable core and feature modules](docs/extensible-architecture.md) | Extend features through declarations and contracts without repeated central-code edits |
 | [Export-module example](examples/extensible-export-module.md) | Expected change scope and verification for adding a format through an existing gateway |

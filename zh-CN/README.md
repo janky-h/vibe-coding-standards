@@ -6,22 +6,22 @@
 
 开始使用不需要先成为架构专家，但你需要决定产品应该怎样工作、了解哪一个模块负责哪一条规则，并核对交付结果是否符合预期。智能体可以准备方案和证据，却不能把假设当作已确认的需求，也不能把未验证的结果当作成功。
 
-版本：0.3.0。许可证：[MIT](../LICENSE)。
+版本：0.4.0。许可证：[MIT](../LICENSE)。
 
 ## 从这里开始
 
-1. 阅读[快速入门](docs/quick-start.md)，获取首次任务提示词和小型项目目录示例。
+1. 在编程智能体中打开项目，复制[新项目或已有项目接入提示词](docs/project-setup.md)，让智能体在本地应用规范并记录未决事项。然后阅读[快速入门](docs/quick-start.md)，开始首次开发任务。
 2. 采用[核心规范](docs/standard.md)与[稳定核心架构规则](docs/extensible-architecture.md)，按[开发流程](docs/development-workflow.md)推进每次变更。
-3. 将[智能体指令模板](templates/AGENTS.template.md)复制为项目的 `AGENTS.md`，先填写真实的职责、路径和命令，再让智能体修改代码。
+3. 检查生成的 `AGENTS.md`。手动接入时，适配[智能体指令模板](templates/AGENTS.template.md)并与已有指令合并，先填写真实职责、路径和命令，再让智能体修改代码。
 4. 用[质量门禁](docs/quality-gates.md)判断是否可以进入实现、集成和发布。
 5. 并行开发前，约定[协作协议](docs/collaboration.md)，使用[任务模板](templates/TASK.md)分配工作。
-
 6. Web 应用先完成 [dsphere-agent MCP 安装](docs/dsphere-agent-installation.md)，再采用[自动浏览器测试与修复闭环](docs/web-testing.md)。
 
 ## 内容导航
 
 | 材料 | 用途 |
 | --- | --- |
+| [项目接入与可复制提示词](docs/project-setup.md) | 为新项目或已有项目应用规范、固定来源版本并检查接入结果 |
 | [核心规范](docs/standard.md) | 架构、契约、状态、安全与智能体可靠性 |
 | [稳定核心与功能模块](docs/extensible-architecture.md) | 通过声明与契约扩展功能，避免反复修改中央代码 |
 | [导出模块示例](examples/extensible-export-module.md) | 经已有网关新增格式的修改范围与验证 |

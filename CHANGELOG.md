@@ -2,6 +2,13 @@
 
 English | [简体中文](zh-CN/CHANGELOG.md)
 
+## 0.4.0
+
+- Added bilingual quick setup instructions and self-contained, copyable prompts for new and existing projects, plus a follow-up development prompt.
+- Explained source revision pinning, safe instruction merging, project-specific command discovery, adoption records, and honest handling of legacy gaps and missing prerequisites.
+- Included stable-core architecture, collaboration, quality gates, and the DSphere web test-and-repair profile in the setup workflow.
+- Linked setup from both READMEs and quick starts; existing normative rule and gate IDs are unchanged.
+
 ## 0.3.0
 
 - Made stable-core and feature-extension requirements explicit under A01, with S01–S08 covering ownership, declarations, generic dispatch, secure registration, change scope, conformance, and deliberate core evolution.
