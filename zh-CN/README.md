@@ -6,12 +6,12 @@
 
 开始使用不需要先成为架构专家，但你需要决定产品应该怎样工作、了解哪一个模块负责哪一条规则，并核对交付结果是否符合预期。智能体可以准备方案和证据，却不能把假设当作已确认的需求，也不能把未验证的结果当作成功。
 
-版本：0.2.0。许可证：[MIT](../LICENSE)。
+版本：0.3.0。许可证：[MIT](../LICENSE)。
 
 ## 从这里开始
 
 1. 阅读[快速入门](docs/quick-start.md)，获取首次任务提示词和小型项目目录示例。
-2. 采用[核心规范](docs/standard.md)，按[开发流程](docs/development-workflow.md)推进每次变更。
+2. 采用[核心规范](docs/standard.md)与[稳定核心架构规则](docs/extensible-architecture.md)，按[开发流程](docs/development-workflow.md)推进每次变更。
 3. 将[智能体指令模板](templates/AGENTS.template.md)复制为项目的 `AGENTS.md`，先填写真实的职责、路径和命令，再让智能体修改代码。
 4. 用[质量门禁](docs/quality-gates.md)判断是否可以进入实现、集成和发布。
 5. 并行开发前，约定[协作协议](docs/collaboration.md)，使用[任务模板](templates/TASK.md)分配工作。
@@ -23,6 +23,8 @@
 | 材料 | 用途 |
 | --- | --- |
 | [核心规范](docs/standard.md) | 架构、契约、状态、安全与智能体可靠性 |
+| [稳定核心与功能模块](docs/extensible-architecture.md) | 通过声明与契约扩展功能，避免反复修改中央代码 |
+| [导出模块示例](examples/extensible-export-module.md) | 经已有网关新增格式的修改范围与验证 |
 | [开发流程](docs/development-workflow.md) | 功能、缺陷、重构和运行验证的执行步骤 |
 | [质量门禁](docs/quality-gates.md) | 必需证据、决策角色、停止条件与例外 |
 | [协作协议](docs/collaboration.md) | 人员与智能体分工、工作树、共享资源、交接和集成 |

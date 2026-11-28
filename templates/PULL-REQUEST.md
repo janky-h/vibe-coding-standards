@@ -9,6 +9,10 @@ Describe the concrete problem and resulting behavior. Include a before/after exa
 - Invariant restored or preserved: [statement].
 - Contract, compatibility, migration, or security implications: [details or not applicable].
 
+## Architecture change footprint
+
+For feature or extension changes, list the owning module, declaration, registration, and affected consumers. Explain every change to a generic gateway, transport, executor, or core contract; distinguish wiring and generated metadata from changed mechanisms. Link conformance and compatibility evidence. Mark not applicable with a reason for unrelated changes.
+
 ## Verification
 
 | Check | Exact command and directory | Result |

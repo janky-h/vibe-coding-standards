@@ -14,7 +14,7 @@ A solo maintainer can hold several roles. They must still distinguish implementa
 | --- | --- | --- | --- | --- |
 | G0 Scope and authority | Every task, before changes | Classification, relevant instructions, working-tree baseline, scope, permissions, owners | Task owner | Destructive conflict, missing authority, or material ambiguity |
 | G1 Product readiness | New or intentionally changed product behavior | Complete brief, acceptance criteria, permissions, interface sketches if applicable, resolved implementation-changing questions | Product decision-maker | Unspecified behavior, unresolved product decision, or inconsistent requirements |
-| G2 Architecture readiness | Code or contract changes | End-to-end flow, owner, invariants, contracts, lifecycle, failure handling, test plan; defect causal chain when applicable | Technical owner | Unsupported cause, duplicate execution path, or undefined ownership |
+| G2 Architecture readiness | Code or contract changes | End-to-end flow, owner, invariants, contracts, lifecycle, failure handling, test plan, extension contract and change footprint; defect causal chain when applicable | Technical owner | Unsupported cause, duplicate execution path, or undefined ownership |
 | G3 Implementation verification | Before integrating a code change | Relevant type/lint/build results, automated tests, compatibility checks; new regression file for every defect | Implementer and reviewer | Relevant checks fail or required tests were not run |
 | G4 Runtime evidence | Changes dependent on runtime wiring, platform, persistence, or deployment | Loaded build identity, actual boundary exercise, same-run evidence, persisted result where relevant, recovery checks | Verification owner | Wrong build, unknown material outcome, or untested failing boundary |
 | G5 Integration readiness | Before merging | Reviewed combined diff, resolved contract conflicts, integrated revision checks, complete change description | Integrator | Only branch-local evidence exists after material integration changes |
@@ -32,6 +32,14 @@ G1 does not apply to a pure refactor or a defect that restores an established re
 - Data meaning, security, compatibility, recovery, nonfunctional limits, and rollout have decisions or justified not-applicable entries.
 - Open questions have decision owners and deadlines. Questions that change implementation are resolved before dependent work starts.
 - The brief is versioned, and any required external collaboration copy has been read back and checked.
+
+## Stable core and extension gate
+
+Apply the [S01–S08 architecture rules](extensible-architecture.md) whenever a feature extends shared infrastructure. At G2, identify the feature owner, authoritative declaration, injected ports, registration mechanism, expected changed responsibilities, and any justified core-contract change. An ordinary feature that requires repeated business-specific branches in central routing, transport, or execution fails G2 until the ownership or extension contract is corrected.
+
+At G3, compare the actual diff with that expected footprint. Require evidence that the feature can register and execute through the existing generic path, with declaration/handler consistency and representative existing-feature compatibility checks. When the extension point itself changes, the conformance test must exercise real composition and dispatch, including relevant rejection and lifecycle cases. Generated output changes must trace back to their declarations.
+
+At G5, verify the combined registrations, contracts, and generated artifacts after integration. A manual registration entry is allowed; an unexplained shared-core branch is not. Necessary core changes require a recorded invariant, compatibility or migration decision, and affected-consumer tests. Do not weaken security or build a parallel executor just to claim that the core was unchanged.
 
 ## Minimum defect verification
 

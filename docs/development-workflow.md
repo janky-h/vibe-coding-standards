@@ -32,6 +32,8 @@ Choose one authoritative requirements location. Versioned Markdown is sufficient
 
 Trace the affected flow and choose the correct domain or application owner. Write the [technical design](../templates/TECHNICAL-DESIGN.md), including invariants, contracts, state transitions, dependencies, security, migration, and failure recovery where applicable.
 
+For feature extensions, follow the [stable-core architecture rules](extensible-architecture.md). Identify the existing extension point and classify expected edits as feature, declaration, composition, generated output, UI, or core mechanism. Explain why each proposed core edit is necessary. Prefer an existing neutral contract; do not introduce a runtime plugin framework without a demonstrated need.
+
 Compare at least one credible alternative when the choice affects long-term ownership or compatibility. Avoid speculative abstractions and unrelated rewrites. Define tests that would disprove the design, including boundary failures.
 
 For a defect, use the [defect record](../templates/DEFECT.md). When two entry points should behave identically, compare them using the same inputs and state. Locate the first divergent contract. Do not copy the working path into a separate implementation.
@@ -62,7 +64,7 @@ For web projects adopting the [DSphere testing profile](web-testing.md), each me
 
 ## 7 Review and integrate
 
-A reviewer checks the final combined diff against requirements and architectural invariants. The integrator resolves conflicts with the affected owners, reruns impacted checks, and records the integrated revision.
+A reviewer checks the final combined diff against requirements, architectural invariants, and the declared change footprint. Confirm that a feature did not add duplicate catalogs or business-specific branches to generic infrastructure. The integrator resolves conflicts with the affected owners, reruns impacted checks, and records the integrated revision.
 
 Use the [pull request template](../templates/PULL-REQUEST.md). Commits need a concise subject and a body explaining the change, reason, and verification. For defect fixes, include the new regression file and command result.
 

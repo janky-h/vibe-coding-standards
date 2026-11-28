@@ -40,6 +40,9 @@ State whether this is a single package, workspace, monorepo, or integration of i
 4. Keep one authoritative execution and verification path. Do not add bypasses to make one case pass.
 5. Define bounded retries, idempotency, unknown outcomes, recovery, and cleanup at the responsible owner.
 6. Keep secrets and unauthorized user content out of code, logs, fixtures, and external tools.
+7. Add ordinary capabilities in their owning feature modules through one authoritative declaration and the existing registration/dispatch contract. Do not add business-specific branches to generic gateways, bridges, planners, or storage mechanisms.
+8. Permit explicit startup registration and generated projections; do not duplicate catalogs or introduce arbitrary runtime loading. Declarations never grant their own authority.
+9. Classify the expected change footprint before coding. Justify core edits with a shared invariant or contract need, compatibility strategy, and affected-consumer tests. Check the final diff and extension conformance before integration.
 
 ## Workflow and gates
 

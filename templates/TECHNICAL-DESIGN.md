@@ -26,6 +26,21 @@ Describe entry → application → domain → effect → storage → verifier �
 - Why new abstractions are necessary, if any: [reason].
 - Compatibility, migration, rollout, and rollback: [steps].
 
+## Extension contract and change footprint
+
+For extensions, identify the feature owner, public contract, authoritative declaration, registration or composition point, injected dependencies, and generated consumers. If no extension boundary is involved, state why this section is not applicable.
+
+| Module or path | Classification | Why it changes | Preserved contract or invariant | Verification |
+| --- | --- | --- | --- | --- |
+| [path] | [feature/declaration/composition/generated/UI/core] | [reason] | [guarantee] | [check] |
+
+- Existing extension point and why it suffices, or missing shared contract: [evidence].
+- Expected unchanged generic gateway, transport, and execution responsibilities: [scope].
+- Core changes, if any: [invariant, alternatives, owner, version/compatibility decision, migration and rollback].
+- Registration conflicts, unavailable modules, permissions and applicable lifecycle handling: [rules].
+- Conformance evidence: [real registration/dispatch, rejection cases, preserved results, and existing-consumer checks].
+- Final diff versus expected footprint, including generated outputs: [review result].
+
 ## Implementation and verification
 
 | Task | Owner | Dependency | Deliverable | Verification |

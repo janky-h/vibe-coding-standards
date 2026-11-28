@@ -10,6 +10,8 @@ Every important business rule, state transition, and durable resource MUST have 
 
 Group code by cohesive responsibility. Prefer an existing owner when extending behavior. A new abstraction SHOULD isolate a real dependency, lifecycle, or reusable rule. Moving code into a forwarding wrapper alone does not establish a boundary. Keep changes as small as possible while addressing the full proven cause.
 
+Where shared infrastructure supports multiple features, ordinary extensions MUST use feature-owned declarations and the existing registration/dispatch contract. Keep business decisions out of central gateways and transport code. Classify the expected change footprint and justify changes to core mechanisms; explicit composition and derived metadata changes are legitimate. The [stable core and extensible module rules](extensible-architecture.md) define the boundaries, verification, and deliberate core evolution required by this standard.
+
 ## A02 Keep business rules independent of entry points
 
 UI, API, command-line, scheduled, and agent entry points MUST share the same application behavior when they offer the same operation. Adapters own authentication integration, serialization, transport errors, and presentation; application and domain owners own business decisions and state transitions.

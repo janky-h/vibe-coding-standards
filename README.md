@@ -6,12 +6,12 @@ A practical engineering standard for people building software with coding agents
 
 You do not need to be an experienced architect to start. You do need to decide what the product should do, understand which component owns each rule, and check that the delivered behavior matches your intent. An agent can prepare decisions and evidence; it cannot turn an assumption into an approved requirement or a passing result.
 
-Version: 0.2.0. License: [MIT](LICENSE).
+Version: 0.3.0. License: [MIT](LICENSE).
 
 ## Start here
 
 1. Read the [quick start](docs/quick-start.md). It includes a first-task prompt and a small project layout.
-2. Adopt the [core standard](docs/standard.md), then use the [development workflow](docs/development-workflow.md) for each change.
+2. Adopt the [core standard](docs/standard.md) and [stable-core architecture rules](docs/extensible-architecture.md), then use the [development workflow](docs/development-workflow.md) for each change.
 3. Copy [the agent instructions template](templates/AGENTS.template.md) into your project's `AGENTS.md`. Fill in real owners, paths, and commands before asking an agent to change code.
 4. Use the [quality gates](docs/quality-gates.md) to decide when work is ready for implementation, integration, and release.
 5. For parallel work, agree on the [collaboration protocol](docs/collaboration.md) and assign tasks with the [task template](templates/TASK.md).
@@ -23,6 +23,8 @@ Version: 0.2.0. License: [MIT](LICENSE).
 | Material | Purpose |
 | --- | --- |
 | [Core standard](docs/standard.md) | Architecture, contracts, state, security, and reliable agent behavior |
+| [Stable core and feature modules](docs/extensible-architecture.md) | Extend features through declarations and contracts without repeated central-code edits |
+| [Export-module example](examples/extensible-export-module.md) | Expected change scope and verification for adding a format through an existing gateway |
 | [Development workflow](docs/development-workflow.md) | Feature, defect, refactor, and runtime verification procedures |
 | [Quality gates](docs/quality-gates.md) | Required evidence, decision owners, stop conditions, and exceptions |
 | [Collaboration protocol](docs/collaboration.md) | Human and agent roles, worktrees, shared resources, handoffs, and integration |
